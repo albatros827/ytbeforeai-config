@@ -1,0 +1,19 @@
+name: validate-config
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: validate JSON syntax
+        run: python3 -c "import json,sys; json.load(open('config.json'))"
+
+      - name: validate schema
+        run: python3 scripts/validate.py

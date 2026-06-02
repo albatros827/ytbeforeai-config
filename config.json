@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "killSwitch": false,
+  "message": null,
+  "minExtensionVersion": "1.0.0",
+  "adapters": {
+    "youtube": {
+      "enabled": true,
+      "itemSelector": null,
+      "textSelector": null
+    }
+  }
+}
